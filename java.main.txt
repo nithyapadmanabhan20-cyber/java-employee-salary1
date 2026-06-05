@@ -1,0 +1,42 @@
+import java.io.*;
+import java.util.Scanner;
+
+
+public class Main
+{
+public static void main(String args[])
+{
+double basic, hra, da, pf, gross;
+
+Scanner S = new Scanner(System.in);
+
+System.out.println("Enter the salary of an employee");
+basic = S.nextDouble();
+
+if(basic >= 3000)
+{
+hra = basic * 20 / 100;
+da = basic * 10 / 100;
+pf = basic * 5 / 100;
+}
+else
+{
+hra = basic * 10 / 100;
+da = basic * 5 / 100;
+pf = basic * 2 / 100;
+}
+
+gross = basic + hra + da + pf;
+
+System.out.println("The basic salary of an employee is " + basic);
+System.out.println("The hra of an employee is " + hra);
+System.out.println("The da of an employee is " + da);
+System.out.println("The pf of an employee is " + pf);
+System.out.println("The gross salary of an employee is " + gross);
+}
+}
+
+
+
+
+
